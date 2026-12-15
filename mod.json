@@ -1,0 +1,20 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"id": "miusuario.hz8000",
+	"name": "8000 Hz",
+	"version": "v1.0.0",
+	"developer": "miusuario",
+	"description": "Muestra 8000 Hz en todos tus aparatos (solo visual).",
+	"settings": {
+		"mostrar-en-nivel": {
+			"type": "bool",
+			"name": "Mostrar en el nivel",
+			"description": "Pone 8000 Hz en la esquina mientras juegas.",
+			"default": true
+		}
+	}
+}
